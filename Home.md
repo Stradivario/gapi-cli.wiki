@@ -97,4 +97,5 @@ gapi test --my-enviroment
 
 ## Additional Commands
 
- - **[schema](http)**
+ - **[start](https://github.com/Stradivario/gapi-cli/wiki/start)**
+ - **[schema](https://github.com/Stradivario/gapi-cli/wiki/schema)**
