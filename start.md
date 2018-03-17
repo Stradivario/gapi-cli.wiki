@@ -6,7 +6,7 @@
 
 
 ##### Run start with different environment
-###### It will take configuration from gapi-cli.conf.yml 
+###### It will take "local" default configuration from gapi-cli.conf.yml 
 
 #### Custom environments
 ```yml
