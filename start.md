@@ -7,7 +7,6 @@
 
 ##### Run start with different environment
 ###### It will take configuration from gapi-cli.conf.yml 
-###### You can extend configurations from APP when you write after environment "extends app/my-environment"
 
 #### Custom environments
 ```yml
