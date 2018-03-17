@@ -51,7 +51,7 @@ gapi start --prod
 
 ##### Running with custom enviroment
 ```bash
-gapi test --my-enviroment
+gapi start --my-enviroment
 ```
 
 
