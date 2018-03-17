@@ -56,5 +56,7 @@ It is really important when you do something inside your API to preserve the sam
 ```
 
 Open package json and add inside "events" hook "restart" put some sleep for example 4 seconds so your server will successfully start for this period then introspect schema.
-
 You are done! :)
+
+
+### ** Important this feature is added inside gapi-starter and gapi-starter-advanced projects!
