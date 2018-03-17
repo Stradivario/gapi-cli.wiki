@@ -29,9 +29,9 @@ It is really important when you do something inside your API to preserve the sam
 1. Server is started
 2. You change User schema "username" value to "username2"
 3. Your schema is mapped to generated schema and return result for USERS TYPE
-4. On runtime when you change something inside server app will restart and trigger "npm run lint" 
-5. On this stage you will understand that something inside your SCHEMA is changed.
-6. When you write tests you MAP your schema and expected values to same typing if something is wrong second you will understand it from your unit or e2e tests.
+4. On runtime when you change something inside server, the app will restart and trigger "npm run lint" 
+5. On this moment you will understand that something inside your SCHEMA is changed!
+6. When you write tests you can MAP your schema and expected values to be with same typing, second you will understand it from your unit or e2e tests because they also are mapped to index.d.ts automatically generated typings.
 7. Another benefit from this is when you integrate Client Side application like ANGULAR your Typings are mapped also to Client side and when you run your application doing some feature you will not be able to compile because server schema is changed but your Angular 2 cli compiler will introspect schema and build application then you will understand that there is a problem and you get it on Development not Production :) 
 
 
