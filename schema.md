@@ -1,0 +1,32 @@
+## gapi start
+
+### Overview
+
+**gapi schema introspect** will generate schema based on current API Types
+
+You can configurate path to inspect by entering your URL inside gapi-cli.conf.yml
+
+```yml
+config:
+# Application configuration
+  schema:
+    introspectionEndpoint: http://localhost:9000/graphql
+    introspectionOutputFolder: ./src/app/core/api-introspection
+```
+
+
+**introspectionEndpoint** is the graphql API endpoint to check for schema
+**introspectionOutputFolder** is the output folder of compiled schema will generate index.d.ts
+**TODO introspectionAuthToken** is token to use for if API Introspect is disabled for unauthenticated users
+
+How to use on Server Restart and why you need this ?
+
+It is really important when you do something inside your API to preserve the same Types without any changes or if there are any changes people responsible for the project should know about this change.With GAPI you get this change on RUNTIME explanation:
+
+1. Server is started
+2. You change User schema "username" value to "username2"
+3. Your schema is mapped to generated schema and return result for USERS TYPE
+4. On runtime when you change something inside server app will restart and trigger "npm run lint" 
+5. On this stage you will understand that something inside your SCHEMA is changed.
+6. When you write tests you MAP your schema and expected values to same typing if something is wrong second you will understand it from your unit or e2e tests.
+7. Another benefit from this is when you integrate Client Side application like ANGULAR your Typings are mapped also to Client side and when you run your application doing some feature you will not be able to compile because server schema is changed but your Angular 2 cli compiler will introspect schema and build application then you will understand that there is a problem and you get it on Development not Production :) 
