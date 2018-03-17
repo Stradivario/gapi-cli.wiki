@@ -2,7 +2,10 @@
 
 ### Overview
 
-**gapi schema introspect** will generate schema based on current API Types
+This command will generate schema based on current API Types
+```bash
+gapi schema introspect
+```
 
 You can configurate path to inspect by entering your URL inside gapi-cli.conf.yml
 
@@ -15,9 +18,9 @@ config:
 ```
 
 
-**introspectionEndpoint** is the graphql API endpoint to check for schema
-**introspectionOutputFolder** is the output folder of compiled schema will generate index.d.ts
-**TODO introspectionAuthToken** is token to use for if API Introspect is disabled for unauthenticated users
+* **introspectionEndpoint** is the graphql API endpoint to check for schema
+* **introspectionOutputFolder** is the output folder of compiled schema will generate index.d.ts
+* **TODO introspectionAuthToken** is token to use for if API Introspect is disabled for unauthenticated users
 
 How to use on Server Restart and why you need this ?
 
@@ -30,3 +33,28 @@ It is really important when you do something inside your API to preserve the sam
 5. On this stage you will understand that something inside your SCHEMA is changed.
 6. When you write tests you MAP your schema and expected values to same typing if something is wrong second you will understand it from your unit or e2e tests.
 7. Another benefit from this is when you integrate Client Side application like ANGULAR your Typings are mapped also to Client side and when you run your application doing some feature you will not be able to compile because server schema is changed but your Angular 2 cli compiler will introspect schema and build application then you will understand that there is a problem and you get it on Development not Production :) 
+
+
+
+### How to use on every APP restart ? 
+
+```json
+  "nodemonConfig": {
+    "ignore": [
+      "./src/**/*.spec.ts"
+    ],
+    "verbose": false,
+    "exec": "ts-node ./src/main.ts",
+    "watch": [
+      "./src/**/*.ts"
+    ],
+    "events": {
+      "restart": "sleep 4 && gapi schema introspect"
+    },
+    "ext": "ts"
+  },
+```
+
+Open package json and add inside "events" hook "restart" put some sleep for example 4 seconds so your server will successfully start for this period then introspect schema.
+
+You are done! :)
