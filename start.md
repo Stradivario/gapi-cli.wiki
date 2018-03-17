@@ -1,8 +1,10 @@
 ## gapi start
 
 ### Overview
-
-**gapi start** start the application with nodemon and compile on runtime with ts-node then you can open http://localhost:9000 to see your application working.
+```bash
+gapi start
+```
+ start the application with nodemon and compile on runtime with ts-node then you can open http://localhost:9000 to see your application working.
 
 
 ##### Run start with different environment
