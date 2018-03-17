@@ -1,7 +1,7 @@
 # Gapi CLI
 
 ### Overview
-The Angular CLI is a tool to initialize, develop, scaffold and maintain Angular applications
+The Gapi CLI is a tool to initialize, develop, scaffold and maintain Gapi applications
 
 ### Getting Started
 
