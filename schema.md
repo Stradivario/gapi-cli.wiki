@@ -60,3 +60,8 @@ You are done! :)
 
 
 ### ** Important this feature is added inside gapi-starter and gapi-starter-advanced projects!
+
+## Additional Arguments
+
+ - **--collect-documents** - it will generate documents.ts inside introspection folder then you can insert your DOCUMENTS inside Angular 5 project check for more info [gapi-angular-client](https://github.com/Stradivario/gapi-angular-client)
+
