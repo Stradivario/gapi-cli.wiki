@@ -66,7 +66,7 @@ You are done! :)
  - **--collect-documents** - it will generate documents.ts inside introspection folder then you can insert your DOCUMENTS inside Angular 5 project check for more info [gapi-angular-client]
  - **--collect-types** - it will generate documentTypes.ts inside introspection folder then you can insert your Generic second argument on Mutation Query Subscription that way you will not miss any query that you wrote inside your Angular 5 project.
 
-Example generated typings based on files `*.graphql*` inside your project
+Example generated types based on files `*.graphql*` inside your project
 ```typescript
 export type DocumentTypes =
  | 'findUser.query.graphql'
