@@ -63,5 +63,9 @@ You are done! :)
 
 ## Additional Arguments
 
- - **--collect-documents** - it will generate documents.ts inside introspection folder then you can insert your DOCUMENTS inside Angular 5 project check for more info [gapi-angular-client](https://github.com/Stradivario/gapi-angular-client)
+ - **--collect-documents** - it will generate documents.ts inside introspection folder then you can insert your DOCUMENTS inside Angular 5 project check for more info [gapi-angular-client]
+ - **--collect-types** - it will generate documentTypes.ts inside introspection folder then you can insert your Generic second argument on Mutation Query Subscription that way you will not miss any query that you write inside your Angular 5 project check for more info [gapi-angular-client](https://github.com/Stradivario/gapi-angular-client)
+
+
+
 
