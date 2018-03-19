@@ -74,6 +74,20 @@ export type DocumentTypes =
  | 'subscribeToUserMessagesBasic.subscription.graphql';
 ```
 
+On Runtime when angular compiler compiles if there is a missmatch between what you wrote and what is generated from schema collection you will get that kind of error:
+
+ ![Alt Text](https://raw.githubusercontent.com/Stradivario/gapi-cli-docs/master/src/assets/images/angular-error.png)
+
+
+Ts-lint will also give you a sign that something is wrong:
+
+ ![Alt Text](https://raw.githubusercontent.com/Stradivario/gapi-cli-docs/master/src/assets/images/angular-compiler-error.png)
+
+ Also you have one of the best features IDE String literal suggestion
+
+ ![Alt Test](https://raw.githubusercontent.com/Stradivario/gapi-cli-docs/master/src/assets/images/ide-suggestion.png)
+
+
 Check for more info [gapi-angular-client](https://github.com/Stradivario/gapi-angular-client)
 
 
