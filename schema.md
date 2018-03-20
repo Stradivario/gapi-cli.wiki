@@ -1,4 +1,3 @@
-## gapi schema
 
 ### Overview
 
