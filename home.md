@@ -1,7 +1,7 @@
 # Gapi CLI
 
 ### Overview
-The Gapi CLI is a tool to initialize, develop and maintain Gapi applications
+The Gapi CLI is a tool to initialize, develop and maintain [Gapi](https://github.com/Stradivario/gapi) applications
 
 ### Getting Started
 
