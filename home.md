@@ -7,7 +7,7 @@ The Gapi CLI is a tool to initialize, develop and maintain [Gapi](https://github
 
 To install Gapi CLI:
 ```bash
-npm install -g Stradivario/gapi-cli
+npm install -g @gapi/cli
 ```
 Generating and serving an Gapi project via a development server Create and run a new project:
 
