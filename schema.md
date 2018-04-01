@@ -67,10 +67,16 @@ You are done! :)
 
 Example generated types based on files `*.graphql*` inside your project
 ```typescript
-export type DocumentTypes =
- | 'findUser.query.graphql'
- | 'publishSignal.mutation.graphql'
- | 'subscribeToUserMessagesBasic.subscription.graphql';
+function strEnum<T extends string>(o: Array<T>): {[K in T]: K} {
+    return o.reduce((res, key) => {
+        res[key] = key;
+        return res;
+    }, Object.create(null));
+}
+const DocumentTypes = strEnum(['findUser.query.graphql',
+'publishSignal.mutation.graphql',
+'subscribeToUserMessagesBasic.subscription.graphql']);
+export type DocumentTypes = keyof typeof DocumentTypes;
 ```
 
 On Runtime when angular compiler compiles if there is a missmatch between what you wrote and what is generated from schema collection you will get that kind of error:
