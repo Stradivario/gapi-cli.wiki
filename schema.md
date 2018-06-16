@@ -73,7 +73,7 @@ function strEnum<T extends string>(o: Array<T>): {[K in T]: K} {
         return res;
     }, Object.create(null));
 }
-const DocumentTypes = strEnum(['findUser.query.graphql',
+export const DocumentTypes = strEnum(['findUser.query.graphql',
 'publishSignal.mutation.graphql',
 'subscribeToUserMessagesBasic.subscription.graphql']);
 export type DocumentTypes = keyof typeof DocumentTypes;
