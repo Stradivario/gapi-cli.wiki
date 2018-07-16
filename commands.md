@@ -17,7 +17,7 @@ You can create Advanced command line interfaces with GAPI like in [this](https:/
 
 
 # Important
-### You can **chain** functions and  they will be executed from bottom to top of YML file example:
+### You can **chain** functions and  they will be executed from top to bottom of YML file example:
 ```yml
   workers:
     start:
