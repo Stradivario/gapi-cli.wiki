@@ -87,3 +87,10 @@ config:
     prod: extends app/prod
     worker: extends app/prod
 ```
+
+
+Parcel JS
+
+```bash
+gapi start --local --parcel
+```
