@@ -14,3 +14,10 @@ node ./dist/main.js
 ```
 
 This will not build your node_modules!
+
+
+Bundling `node_modules`
+
+gapi build --bundle-modules
+
+The application will be inside `./dist/main.js` as usual
