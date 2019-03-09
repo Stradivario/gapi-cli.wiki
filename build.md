@@ -22,7 +22,7 @@ This will not build your node_modules!
 gapi build --bundle-modules
 ```
 
-# You can start application with bundled modules
+### You can start application with bundled modules
 ```bash
 gapi start --local --parcel --bundle-modules
 ```
