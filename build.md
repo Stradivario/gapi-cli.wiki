@@ -18,6 +18,11 @@ This will not build your node_modules!
 
 # Bundling `node_modules`
 
+```bash
 gapi build --bundle-modules
+```
 
-The application will be inside `./dist/main.js` as usual
+# You can start application with bundled modules
+```bash
+gapi start --local --parcel --bundle-modules
+```
