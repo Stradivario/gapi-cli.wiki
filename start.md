@@ -89,23 +89,23 @@ config:
 ```
 
 
-Parcel JS
+### Parcel JS
 
 ```bash
 gapi start --local --parcel
 ```
 
-Debug
+### Debug
 ```bash
 gapi start --local --parcel --inspect
 ```
 
-Debug with breakpoint
+### Debug with breakpoint
 ```bash
 gapi start --local --parcel --inspect-brk
 ```
 
-Debug with lint
+### Debug with lint
 ```bash
 gapi start --local --lint --parcel --inspect-brk
 ```
