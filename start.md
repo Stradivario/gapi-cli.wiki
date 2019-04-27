@@ -105,7 +105,8 @@ gapi start --local --parcel --inspect
 gapi start --local --parcel --inspect-brk
 ```
 
-### Debug with lint
+### Debug with breakpoint and lint
 ```bash
 gapi start --local --lint --parcel --inspect-brk
 ```
+> You have to define command `lint` in your `package.json`
