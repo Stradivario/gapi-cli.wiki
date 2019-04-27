@@ -94,3 +94,18 @@ Parcel JS
 ```bash
 gapi start --local --parcel
 ```
+
+Debug
+```bash
+gapi start --local --parcel --inspect
+```
+
+Debug with breakpoint
+```bash
+gapi start --local --parcel --inspect-brk
+```
+
+Debug with lint
+```bash
+gapi start --local --lint --parcel --inspect-brk
+```
