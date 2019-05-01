@@ -89,7 +89,7 @@ gapi daemon link your-link-name
 
 # IMPORTANT
 
-### `gapi-cli.conf.yml` must present inside every folder working with Daemon since the daemon will trigger command
+### `gapi-cli.conf.yml` will be created if not present since daemon will trigger command using configuration from it.
 
 ```bash
 gapi schema introspect --collect-documents --collect-types
