@@ -104,3 +104,33 @@ config:
 ```
 
 Replace with the desired configuration
+
+
+# Custom plugins
+
+Gapi daemon has capability to load external plugins via IPFS network or using regular @gapi module example module can be found [HERE](https://github.com/Stradivario/gapi-daemon-example-plugin)
+
+A simple plugin looks like regular `@rxdi`/`@gapi` module basically every module inside this architecture can be used as a daemon plugin.
+
+```typescript
+import { Module } from '@gapi/core';
+import { MainService } from './services/main.service';
+import { CustomControllerController } from './custom-controller/custom-controller.controller';
+
+@Module({
+    providers: [MainService],
+    controllers: [CustomControllerController]
+})
+export class AppModule {}
+```
+
+You can add also plugins via IPFS https://ipfs.io/ipfs/QmY74wyqeeHYVtEkChvbQypxeZd43rk77hY8yfaU16fZQ4 this is `@rxdi/deploy` plugin module can be found here https://ipfs.io/ipfs/QmYtvfC5cXutnH6y7nK8eGnPcAkU75DpngR3vGDk9A9KQt
+
+```
+gapi plugin add QmY74wyqeeHYVtEkChvbQypxeZd43rk77hY8yfaU16fZQ4
+```
+
+Remove
+```
+gapi plugin remove QmY74wyqeeHYVtEkChvbQypxeZd43rk77hY8yfaU16fZQ4
+```
