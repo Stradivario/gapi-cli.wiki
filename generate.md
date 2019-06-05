@@ -19,3 +19,14 @@
 `--dry-run (alias: -d)` 
 
 `--force (alias: -f)`
+
+
+## Configuration
+Default configuration can be set inside `gapi-cli.conf.yml`
+
+```yml
+config:
+  schematics:
+    name: @rxdi/schematics
+    dryRun: false
+```
