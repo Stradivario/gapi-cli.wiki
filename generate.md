@@ -29,4 +29,5 @@ config:
   schematics:
     name: @rxdi/schematics
     dryRun: false
+    force: false
 ```
