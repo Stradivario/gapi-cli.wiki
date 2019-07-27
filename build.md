@@ -22,6 +22,12 @@ This will not build your node_modules!
 gapi build --bundle-modules
 ```
 
+## Building `glob` files
+
+```bash
+gapi build --glob ./my-file.ts,./my-file2.ts
+```
+
 ### You can start application with bundled modules
 This does not require you to build application or to install node_modules, the script will automatically resolve this situation.
 ```bash
